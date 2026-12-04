@@ -1,0 +1,20 @@
+﻿Rank,Variable,Predictor,Category,Question,Mean_abs_SHAP_log_odds,Mean_signed_SHAP_log_odds,Percent_of_total_abs_SHAP
+1,q24,School bullying,School experiences,"During the past 12 months, have you ever been bullied on school property?",0.7861197645577304,-0.019117477723645502,34.550942595198634
+2,q26,Sadness / hopelessness,Mental health,"During the past 12 months, did you ever feel so sad or hopeless almost every day for two weeks or more in a row that you stopped doing some usual activities?",0.29457763572924156,-0.00755916713358856,12.947053923312115
+3,q2,Sex,Demographics,What is your sex?,0.18413295878301988,-0.004352101287018092,8.09287283646332
+4,q27,Suicidal ideation,Mental health,"During the past 12 months, did you ever seriously consider attempting suicide?",0.13916487368090322,-0.0035619502512040475,6.1164694981585725
+5,q89,Verbal abuse at home,Household environment,"During your life, how often has a parent or other adult in your home insulted you or put you down?",0.12469382188250235,0.00039906412981237355,5.480448751039987
+6,q36,Electronic vaping,Risk behaviours,"During the past 30 days, on how many days did you use an electronic vapor product?",0.11298659134754672,0.0017439085168269464,4.965901390194052
+7,q14,School safety absence,School experiences,"During the past 30 days, on how many days did you not go to school because you felt you would be unsafe at school or on your way to or from school?",0.1097999870312191,-0.005402971135826636,4.825846162261969
+8,q42,Alcohol use,Risk behaviours,"During the past 30 days, on how many days did you have at least one drink of alcohol?",0.09921366193648588,0.003575786270985163,4.360563991360162
+9,q17,Physical fight at school,School experiences,"During the past 12 months, how many times were you in a physical fight on school property?",0.09537804923705585,0.0025756305796854877,4.191984036790543
+10,q80,Social media frequency,Digital behaviour,How often do you use social media?,0.08519366568673065,-0.0016057385352415236,3.744367697297109
+11,q23,Racial/ethnic discrimination,School experiences,"During your life, how often have you felt that you were treated badly or unfairly in school because of your race or ethnicity?",0.07911633681668889,-0.007334414959349118,3.4772615254543378
+12,q99,Basic needs support,Household environment,"During your life, how often has there been an adult in your household who tried hard to make sure your basic needs were met, such as looking after your safety and making sure you had clean clothes and enough to eat?",0.052344551888991696,0.0032786338872947546,2.3006082393888643
+13,q84,Poor mental health,Mental health,"During the past 30 days, how often was your mental health not good? (Poor mental health includes stress, anxiety, and depression.)",0.03278931212938644,-0.0015105952398307067,1.4411311001140517
+14,q3,Grade,Demographics,In what grade are you?,0.02482560416156567,-0.0013795384293107365,1.091116217844933
+15,q85,Sleep duration,Health and lifestyle,"On an average school night, how many hours of sleep do you get?",0.022631846576813663,0.0020657480373095284,0.9946978401424066
+16,q76,Physical activity,Health and lifestyle,"During the past 7 days, on how many days were you physically active for a total of at least 60 minutes per day? (Add up all the time you spent in any kind of physical activity that increased your heart rate and made you breathe hard some of the time.)",0.014162002809416636,-0.000672941375978903,0.6224376591987625
+17,q87,Academic performance,School experiences,"During the past 12 months, how would you describe your grades in school?",0.013901636491219642,0.002187591800867992,0.6109942352838217
+18,q48,Marijuana use,Risk behaviours,"During the past 30 days, how many times did you use marijuana?",0.002759553513019166,0.0003339349096966056,0.12128581332685989
+19,q1,Age,Demographics,How old are you?,0.0014565340926041125,0.000846374651397433,0.06401648716951797

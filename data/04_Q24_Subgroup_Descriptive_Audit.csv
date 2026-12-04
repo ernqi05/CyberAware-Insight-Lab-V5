@@ -1,0 +1,4 @@
+Q24_Response,N,Q25_Yes_N,Q25_Yes_Pct,Mean_Fitted_Probability,Observed_Positive_Missed_In_Sample,Important_Note
+Yes — school bullying,233,123,52.79,55.75,4,Training explanation sample: descriptive; NOT out-of-fold error rate
+No — school bullying,957,80,8.36,7.27,75,Training explanation sample: descriptive; NOT out-of-fold error rate
+Missing,10,3,30.0,39.1,0,Training explanation sample: descriptive; NOT out-of-fold error rate
